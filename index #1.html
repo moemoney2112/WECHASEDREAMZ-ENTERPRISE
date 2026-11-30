@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="WECHASEDREAMZ — barbering, business, and building what's next. Fresh cuts, good conversation, and an entrepreneurial mindset.">
+  <meta name="theme-color" content="#171614">
+  <meta property="og:title" content="WECHASEDREAMZ | Fresh Cuts. Bigger Vision.">
+  <meta property="og:description" content="Premium barbering, good conversation, and a bigger vision. Book your next appointment with WECHASEDREAMZ in Tempe, Arizona.">
+  <meta property="og:url" content="https://wechasedreamz.com">
+  <title>WECHASEDREAMZ | Fresh Cuts. Bigger Vision.</title>
+  <style>
+    :root{--ink:#080d18;--navy:#101d35;--blue:#246bce;--red:#e54855;--white:#f6f7fb;--muted:#aab4c5;--line:rgba(255,255,255,.13)}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--ink);color:var(--white);font-family:Inter,Arial,Helvetica,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    .topline{height:5px;background:linear-gradient(90deg,var(--blue) 0 45%,#fff 45% 55%,var(--red) 55%)}
+    header{position:sticky;top:0;z-index:10;background:rgba(8,13,24,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-weight:950;letter-spacing:.08em;font-size:1.1rem}.brand span{color:var(--red)}
+    .navlinks{display:flex;gap:26px;color:#d3d9e4;font-size:.9rem}.navlinks a:hover{color:#fff}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 21px;border-radius:6px;background:var(--blue);font-weight:800;letter-spacing:.02em;transition:.2s;border:1px solid var(--blue)}
+    .btn:hover{transform:translateY(-2px);background:#347fe8}.btn.outline{background:transparent;border-color:rgba(255,255,255,.35)}
+    .hero{position:relative;overflow:hidden;min-height:660px;display:flex;align-items:center;background:
+      radial-gradient(ellipse at 82% 35%,rgba(36,107,206,.28),transparent 34%),
+      radial-gradient(ellipse at 15% 90%,rgba(229,72,85,.18),transparent 32%),
+      linear-gradient(130deg,#080d18 10%,#101d35 60%,#080d18)}
+    .hero:before{content:"";position:absolute;inset:0;opacity:.14;background-image:linear-gradient(rgba(255,255,255,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.12) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(to right,black,transparent)}
+    .hero:after{content:"";position:absolute;width:410px;height:410px;right:7%;top:17%;border:1px solid rgba(255,255,255,.12);border-radius:50%;box-shadow:0 0 0 35px rgba(255,255,255,.025),0 0 0 75px rgba(255,255,255,.02)}
+    .hero-content{position:relative;z-index:1;max-width:700px;padding:100px 0}
+    .eyebrow{color:#8dbbff;font-size:.76rem;font-weight:900;letter-spacing:.2em;text-transform:uppercase}
+    h1{font-size:clamp(3.1rem,8vw,6.7rem);line-height:.94;letter-spacing:-.065em;margin:20px 0 25px;font-weight:950}
+    h1 em{font-style:normal;color:#7fb2ff}.hero p{font-size:1.15rem;color:#c2cada;max-width:580px;margin-bottom:32px}
+    .actions{display:flex;gap:13px;flex-wrap:wrap}.micro{margin-top:38px;color:#98a5ba;font-size:.82rem;letter-spacing:.04em}
+    section{padding:92px 0}.section-head{max-width:680px;margin-bottom:42px}.section-head h2{font-size:clamp(2.2rem,5vw,3.6rem);line-height:1.05;letter-spacing:-.045em;margin:12px 0}.section-head p{color:var(--muted)}
+    .intro{display:grid;grid-template-columns:1.05fr .95fr;gap:55px;align-items:center}
+    .intro-copy p{color:#bdc6d5;font-size:1.05rem}.quote{border-left:3px solid var(--red);padding:8px 0 8px 22px;margin-top:28px;color:#fff;font-size:1.35rem;font-weight:800}
+    .visual{min-height:390px;border-radius:14px;border:1px solid var(--line);padding:28px;position:relative;overflow:hidden;background:linear-gradient(145deg,rgba(36,107,206,.23),rgba(229,72,85,.12)),#111b2d}
+    .visual .big{font-size:clamp(4rem,9vw,7rem);font-weight:950;line-height:.85;letter-spacing:-.08em;position:absolute;left:28px;bottom:35px}
+    .visual .stripe{position:absolute;right:55px;top:-35px;width:75px;height:470px;transform:rotate(28deg);background:repeating-linear-gradient(0deg,#e54855 0 22px,#fff 22px 44px,#246bce 44px 66px);opacity:.9;border-radius:30px;box-shadow:0 0 50px rgba(36,107,206,.3)}
+    .visual small{position:relative;z-index:1;letter-spacing:.18em;color:#cbd7ea;font-weight:800}
+    .dark{background:#0d1525;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{padding:28px;border:1px solid var(--line);border-radius:10px;background:linear-gradient(145deg,rgba(255,255,255,.045),rgba(255,255,255,.015));min-height:250px}
+    .number{font-size:.78rem;color:#8dbbff;font-weight:900;letter-spacing:.15em}.card h3{font-size:1.35rem;margin:20px 0 10px}.card p{color:var(--muted);margin:0}
+    .vision{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.vision-panel{padding:35px;border-radius:12px;background:linear-gradient(135deg,#142b4d,#101827);border:1px solid var(--line)}
+    .vision-panel h3{font-size:1.7rem;margin:0 0 12px}.vision-panel p{color:#c0cada}
+    .pillrow{display:flex;gap:9px;flex-wrap:wrap;margin-top:24px}.pill{border:1px solid rgba(255,255,255,.2);border-radius:100px;padding:7px 12px;color:#dce5f4;font-size:.8rem}
+    .cta{padding:80px 0;background:linear-gradient(110deg,rgba(36,107,206,.25),rgba(229,72,85,.15)),#101d35;text-align:center}
+    .cta h2{font-size:clamp(2.3rem,5vw,4rem);line-height:1.05;letter-spacing:-.05em;margin:12px auto 18px;max-width:760px}.cta p{color:#c5cede;max-width:600px;margin:0 auto 28px}
+    footer{padding:32px 0;color:#99a6ba;font-size:.85rem}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}.foot strong{color:#fff}
+    @media(max-width:760px){.navlinks{display:none}.hero{min-height:590px}.hero:after{right:-230px;opacity:.6}.intro,.vision{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.visual{min-height:310px}section{padding:68px 0}}
+
+    /* WECHASEDREAMZ refreshed palette: white, gold, black, gray, and tan */
+    :root{--ink:#111111;--navy:#242321;--blue:#c49a45;--red:#b89a70;--white:#fbfaf7;--muted:#68645e;--line:rgba(25,24,22,.14)}
+    body{background:#fbfaf7;color:#171614}
+    .topline{background:linear-gradient(90deg,#111 0 25%,#c49a45 25% 75%,#b89a70 75%)}
+    header{background:rgba(17,17,17,.94);border-bottom:1px solid rgba(196,154,69,.35)}
+    .brand span{color:#d6b46b}.navlinks{color:#e5e1d8}.navlinks a:hover{color:#d6b46b}
+    .btn{background:#c49a45;border-color:#c49a45;color:#171614}.btn:hover{background:#d6b46b;border-color:#d6b46b}
+    .btn.outline{color:#fbfaf7;border-color:rgba(251,250,247,.55)}
+    .hero{background:radial-gradient(ellipse at 82% 35%,rgba(196,154,69,.22),transparent 34%),radial-gradient(ellipse at 15% 90%,rgba(184,154,112,.18),transparent 32%),linear-gradient(130deg,#111 10%,#282622 60%,#111)}
+    .hero:before{background-image:linear-gradient(rgba(255,255,255,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.10) 1px,transparent 1px)}
+    .hero:after{border-color:rgba(214,180,107,.24);box-shadow:0 0 0 35px rgba(214,180,107,.035),0 0 0 75px rgba(214,180,107,.025)}
+    .eyebrow{color:#c49a45}h1 em{color:#d6b46b}.hero p{color:#dedbd4}.micro{color:#bdb7ac}
+    .section-head p,.intro-copy p{color:#68645e}.quote{border-left-color:#c49a45;color:#25231f}
+    .visual{background:linear-gradient(145deg,rgba(196,154,69,.24),rgba(184,154,112,.18)),#292722;border-color:rgba(255,255,255,.18)}
+    .visual .stripe{background:repeating-linear-gradient(0deg,#c49a45 0 22px,#fbfaf7 22px 44px,#b89a70 44px 66px);box-shadow:0 0 50px rgba(196,154,69,.22)}
+    .visual small{color:#eee8dc}.visual .big{color:#fbfaf7}
+    .dark{background:#efede8;border-color:rgba(25,24,22,.12)}
+    .card{background:#fff;border-color:rgba(25,24,22,.13);box-shadow:0 10px 28px rgba(25,24,22,.045)}
+    .card h3{color:#211f1b}.card p{color:#68645e}.number{color:#a77c2e}
+    .vision-panel{background:linear-gradient(135deg,#292722,#171614);border-color:rgba(196,154,69,.35)}
+    .vision-panel h3{color:#fbfaf7}.vision-panel p{color:#dedbd4}
+    .pill{border-color:rgba(214,180,107,.42);color:#eee8dc}
+    .cta{background:linear-gradient(110deg,rgba(196,154,69,.20),rgba(184,154,112,.12)),#171614}
+    .cta p{color:#dedbd4}footer{background:#efede8;color:#68645e;border-top:1px solid rgba(25,24,22,.12)}.foot strong{color:#211f1b}
+  </style>
+</head>
+<body>
+  <div class="topline"></div>
+  <header>
+    <div class="wrap"><nav>
+      <a class="brand" href="#home">WECHASE<span>DREAMZ</span></a>
+      <div class="navlinks"><a href="#about">About</a><a href="#barbering">Barbering</a><a href="#reviews">Reviews</a><a href="#ventures">Business</a><a href="#contact">Contact</a></div>
+      <a class="btn" href="#contact">Connect</a>
+    </nav></div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap"><div class="hero-content">
+        <div class="eyebrow">Craft • Vision • Entrepreneurship</div>
+        <h1>FRESH CUTS.<br><em>BIGGER</em> VISION.</h1>
+        <p>Welcome to WECHASEDREAMZ — where the craft of barbering meets the mindset of building something bigger. Good conversation, sharp detail, and a vision that keeps moving.</p>
+        <div class="actions"><a class="btn" href="https://wechasedreamzthebarber.booksy.com/a/" target="_blank" rel="noopener">Book an appointment</a><a class="btn outline" href="tel:+18443732691">Call 1-844-373-2691</a></div>
+        <div class="micro">BARBERING &nbsp; / &nbsp; BUSINESS &nbsp; / &nbsp; REAL ESTATE &nbsp; / &nbsp; WHAT'S NEXT</div>
+      </div></div>
+    </section>
+
+    <section id="about">
+      <div class="wrap intro">
+        <div class="intro-copy">
+          <div class="eyebrow">The idea behind the name</div>
+          <div class="section-head"><h2>Dream it. Build it. Keep chasing.</h2></div>
+          <p>WECHASEDREAMZ is more than a name. It's a mindset rooted in creativity, consistency, and the belief that your next chapter can be bigger than your last.</p>
+          <p>Barbering is the foundation: a place to connect with people, take pride in the details, and help someone leave feeling confident. Beyond the chair, the curiosity keeps growing — learning business, studying real estate, and exploring opportunities that create lasting value.</p>
+          <div class="quote">“Fresh cuts, good conversation, and a bigger vision.”</div>
+        </div>
+        <div class="visual"><small>THE WECHASEDREAMZ MINDSET</small><div class="stripe"></div><div class="big">CHASE<br>DREAMZ<span style="color:#c49a45">.</span></div></div>
+      </div>
+    </section>
+
+    <section class="dark" id="barbering">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">The craft</div><h2>Barbering with purpose.</h2><p>Every appointment is an opportunity to bring skill, care, and personal style together. The goal is simple: quality work and a great experience from start to finish.</p></div>
+        <div class="cards">
+          <article class="card"><div class="number">01 / THE CUT</div><h3>Clean work. Sharp detail.</h3><p>Haircuts, fades, lineups, beard work, and personal style — with attention to the details that make the finish feel right.</p></article>
+          <article class="card"><div class="number">02 / THE EXPERIENCE</div><h3>More than a chair.</h3><p>A welcoming space for good conversation, positive energy, and leaving with confidence.</p></article>
+          <article class="card"><div class="number">03 / THE COMMUNITY</div><h3>Pass the knowledge on.</h3><p>Committed to growth, mentorship, and encouraging the next generation of barbers and independent thinkers.</p></article>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="dark" id="reviews">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">The client experience</div><h2>Real clients. Real feedback.</h2><p>Explore customer ratings, written feedback, service details, and appointment availability directly on our official Booksy page. Reviews stay current at the source.</p></div>
+        <div class="cards">
+          <article class="card"><div class="number">01 / CUSTOMER REVIEWS</div><h3>See what clients are saying.</h3><p>Read the latest customer feedback on our official Booksy profile.</p></article>
+          <article class="card"><div class="number">02 / SERVICES</div><h3>Find the right service.</h3><p>Explore available barbering services and appointment details.</p></article>
+          <article class="card"><div class="number">03 / BOOK ONLINE</div><h3>Reserve your appointment.</h3><p>Choose an available time directly through Booksy.</p></article>
+        </div>
+        <div class="actions" style="margin-top:28px"><a class="btn" href="https://wechasedreamzthebarber.booksy.com/a/" target="_blank" rel="noopener">Read Booksy reviews &amp; book now</a></div>
+        <p style="font-size:.78rem;margin-top:14px">Booksy hosts the live reviews and ratings. This link takes you directly to the WECHASEDREAMZ booking profile.</p>
+      </div>
+    </section>
+
+    <section id="social">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">Follow the journey</div><h2>Stay connected with WECHASEDREAMZ.</h2><p>Follow the official WECHASEDREAMZ accounts for fresh cuts, videos, transformations, and business updates.</p></div>
+        <div class="cards">
+          <article class="card"><div class="number">01 / INSTAGRAM</div><h3>Instagram</h3><p>Fresh cuts, client transformations, and updates.</p><p style="margin-top:20px"><a class="btn" href="https://www.instagram.com/wechasedreamz/" target="_blank" rel="noopener">Follow on Instagram</a></p></article>
+          <article class="card"><div class="number">02 / TIKTOK</div><h3>TikTok</h3><p>Watch the process, the fades, and the finished work.</p><p style="margin-top:20px"><a class="btn" href="https://www.tiktok.com/@wechasedreamz" target="_blank" rel="noopener">Follow on TikTok</a></p></article>
+          <article class="card"><div class="number">03 / YOUTUBE</div><h3>YouTube</h3><p>Video content, barbering, and the bigger vision.</p><p style="margin-top:20px"><a class="btn" href="https://youtube.com/@wechasedreamz" target="_blank" rel="noopener">Subscribe on YouTube</a></p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="ventures">
+      <div class="wrap vision">
+        <div>
+          <div class="eyebrow">Beyond the barber chair</div>
+          <div class="section-head"><h2>One vision. Many lanes.</h2><p>The entrepreneurial journey is about staying curious, learning the fundamentals, and turning ideas into real opportunities.</p></div>
+          <p style="color:#bdc6d5">WECHASEDREAMZ is interested in the bigger picture: business ownership, real estate, development, and building ventures with purpose. This is a space for the journey — the lessons, the connections, and the next opportunity.</p>
+        </div>
+        <div class="vision-panel">
+          <h3>Build with intention.</h3>
+          <p>From the first client to the next business idea, every step is part of the process. Keep learning, make thoughtful moves, and create something that can outlast the moment.</p>
+          <div class="pillrow"><span class="pill">Entrepreneurship</span><span class="pill">Real estate</span><span class="pill">Business growth</span><span class="pill">Mentorship</span><span class="pill">Community</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" id="contact">
+      <div class="wrap">
+        <div class="eyebrow">Let's connect</div>
+        <h2>Have a question, an idea, or ready for a fresh cut?</h2>
+        <p>Reach out about barbering, business conversations, collaborations, or what's next. WECHASEDREAMZ is always about moving forward.</p>
+        <div class="actions" style="justify-content:center"><a class="btn" href="tel:+18443732691">Call 1-844-373-2691</a><a class="btn outline" href="mailto:enterprise@wechasedreamz.com?subject=WECHASEDREAMZ%20Inquiry">Email enterprise@wechasedreamz.com</a><a class="btn" href="https://wechasedreamzthebarber.booksy.com/a/" target="_blank" rel="noopener">Book on Booksy</a></div>
+        <p style="font-size:.9rem;margin-top:22px"><a href="tel:+18443732691">1-844-373-2691</a> &nbsp;|&nbsp; <a href="mailto:enterprise@wechasedreamz.com">enterprise@wechasedreamz.com</a></p>
+        <p style="font-size:.78rem;margin-top:18px">For appointments, booking is available directly through our Booksy profile.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap foot"><div><strong>WECHASEDREAMZ</strong> — Fresh cuts. Bigger vision.</div><div><a href="tel:+18443732691">Call</a> &nbsp;·&nbsp; <a href="mailto:enterprise@wechasedreamz.com">Email</a> &nbsp;·&nbsp; <a href="https://wechasedreamzthebarber.booksy.com/a/" target="_blank" rel="noopener">Booksy</a></div><div>© <span id="year"></span> WECHASEDREAMZ. All rights reserved.</div></div></footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
